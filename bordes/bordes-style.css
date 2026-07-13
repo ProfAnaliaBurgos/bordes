@@ -1,0 +1,132 @@
+
+        /* --- RESET GLOBAL (Modelo de Cajas) --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0f19;
+            color: #ffffff;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap; /* Para que se acomoden si la pantalla es chica */
+        }
+
+        /* =======================================================
+           🎴 TARJETA 1: PERFIL ESTÁNDAR (Bordes y Radios comunes)
+           ======================================================= */
+        .tarjeta-perfil {
+            background-color: #161f32;
+            width: 320px;
+            padding: 2rem;
+            text-align: center;
+            
+            /* --- EXPERIMENTO 1: El Atajo Universal (Grosor + Estilo + Color) --- */
+            border: 3px solid #3b82f6; 
+            
+            /* Redondeado sutil y moderno para la tarjeta */
+            border-radius: 16px; 
+        }
+
+        /* La foto de perfil (Círculo Perfecto) */
+        .avatar-usuario {
+            width: 100px;
+            height: 100px;
+            background-color: #10b981;
+            font-size: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem auto;
+
+            /* --- EXPERIMENTO 2: El círculo (50% en caja cuadrada) --- */
+            border-radius: 50%;
+
+            /* Borde simulando "Usuario Conectado" (Estilo punteado/dashed) */
+            border: 4px dashed #10b981;
+            padding: 5px; /* Despega el emoji del borde */
+            background-clip: content-box; /* Truco para que el fondo no pise el padding */
+        }
+
+        .nombre-gamer {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* El estado del jugador (Uso de Borde Individual) */
+        .estado-texto {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+
+            /* --- EXPERIMENTO 3: Borde Individual como Subrayado --- */
+            border-bottom: 2px solid #334155; 
+        }
+
+        /* Botón de acción (Estilo Cápsula o Píldora) */
+        .btn-seguir {
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+
+            /* --- EXPERIMENTO 4: El botón cápsula (Un número muy grande) --- */
+            border-radius: 50px; 
+        }
+
+        .btn-seguir:hover {
+            background-color: #2563eb;
+        }
+
+
+        /* =======================================================
+           ⚔️ TARJETA 2: ÍTEM ÉPICO (Bordes con Imágenes)
+           ======================================================= */
+        .tarjeta-item-epico {
+            background-color: #1a122c;
+            width: 320px;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 12px;
+
+            /* --- EXPERIMENTO 5: BORDER IMAGE (La Pizza) --- */
+            /* Paso A: Reservamos espacio con un borde transparente obligatorio */
+            border: 20px solid transparent;
+
+            /* Paso B: Aplicamos un gradiente como imagen de borde (para no necesitar archivos externos) */
+            /* Estructura: Imagen de fondo + Corte (Slice) + Repetición/Modo */
+           /* border-image: linear-gradient(to bottom right, #ff007f, #7928ca, #ff007f) 30 stretch;*/
+            border-image: url('img/borde.jpg') 40 round;
+            /* Nota pedagógica: Usamos "stretch" para estirar el degradado, o 
+               puedes probar cambiar "stretch" por "round" si usas una foto externa */
+        }
+
+        .icono-item {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px #ff007f;
+        }
+
+        .titulo-item {
+            color: #ff007f;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .descripcion-item {
+            color: #c084fc;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+    
